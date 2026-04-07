@@ -11,6 +11,6 @@ public class App
         System.out.println( "Hello World!" );
         System.out.println("jenkins is a CI/CD tool");
 
-        System.out.println("Docker it is also a main tool used in devops .. it is used for containiration");
+        System.out.pritnln("poll scm is a feature in jenkins , it wil check the git repo every five minutes");
     }
 }
