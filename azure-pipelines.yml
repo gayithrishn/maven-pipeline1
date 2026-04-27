@@ -7,7 +7,7 @@ trigger:
 - main
 
 pool:
-  name: mylocalpool 
+  name: pool1 
 
 steps:
 - task: Maven@3
