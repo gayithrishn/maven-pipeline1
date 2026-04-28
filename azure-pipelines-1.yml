@@ -7,7 +7,7 @@ trigger:
 - main
 
 pool:
-  name: 'MyLocalPool'
+  name: 'pool2'
 
 steps:
 - checkout: self
